@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>El Universo - Archivo Estelar</title>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <div class="vhs-overlay"></div>
+  <div class="vhs-static"></div>
+
+  <!-- AUDIO -->
+  <audio id="musica" loop>
+    <source src="espacio.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- PANTALLA INICIAL -->
+  <div id="pantalla-inicio">
+
+    <div id="cartel">
+
+      <h2>SISTEMA DE ARCHIVO RETRO</h2>
+
+      <p>¿Cargar secuencia de datos estelares?</p>
+
+      <div class="botones">
+        <button onclick="iniciarPagina()">SÍ</button>
+        <button onclick="iniciarPagina()">NO</button>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- MENÚ -->
+  <div id="menu">
+
+    <div class="item estrellas top-left"
+      onclick="mostrarSeccion('detalle-estrellas')">
+
+      <img src="estrellas.png" class="punto">
+
+      <div class="nombre">Estrellas</div>
+
+    </div>
+
+    <div class="item planetas top-right"
+      onclick="mostrarSeccion('detalle-planetas')">
+
+      <img src="planetas.png" class="punto">
+
+      <div class="nombre">Planetas</div>
+
+    </div>
+
+    <div class="item agujeros center"
+      onclick="mostrarSeccion('detalle-agujeros')">
+
+      <img src="agujero negro.webp" class="punto">
+
+      <div class="nombre">Agujeros Negros</div>
+
+    </div>
+
+    <div class="item galaxias bottom-left"
+      onclick="mostrarSeccion('detalle-galaxias')">
+
+      <img src="galaxia.webp" class="punto">
+
+      <div class="nombre">Galaxias</div>
+
+    </div>
+
+    <div class="item misiones bottom-right"
+      onclick="mostrarSeccion('detalle-misiones')">
+
+      <img src="misiones.png" class="punto">
+
+      <div class="nombre">Misiones</div>
+
+    </div>
+
+  </div>
+
+  <!-- ESTRELLAS -->
+  <div id="detalle-estrellas" class="seccion-detalle">
+
+    <button class="btn-volver" onclick="volverMenu()">
+      [ VOLVER ]
+    </button>
+
+    <div class="contenedor-lista">
+
+      <div class="ficha-fila">
+
+        <img src="secuencia principal.jfif" class="img-ficha">
+
+        <div class="info-ficha">
+
+          <h3>SECUENCIA PRINCIPAL</h3>
+
+          <p>
+            Fase estable donde las estrellas
+            fusionan hidrógeno en helio.
+          </p>
+
+          <span class="ejemplo">
+            EJEMPLO: El Sol
+          </span>
+
+        </div>
+
+      </div>
+
+      <div class="ficha-fila">
+
+        <img src="gigante roja.webp" class="img-ficha">
+
+        <div class="info-ficha">
+
+          <h3>GIGANTE ROJA</h3>
+
+          <p>
+            Estrella que ha agotado su hidrógeno
+            y se expande enfriándose.
+          </p>
+
+          <span class="ejemplo">
+            EJEMPLO: Betelgeuse
+          </span>
+
+        </div>
+
+      </div>
+
+      <div class="ficha-fila">
+
+        <img src="enana roja.jfif" class="img-ficha">
+
+        <div class="info-ficha">
+
+          <h3>ENANA ROJA</h3>
+
+          <p>
+            Estrellas pequeñas y frías que
+            viven billones de años.
+          </p>
+
+          <span class="ejemplo">
+            EJEMPLO: Próxima Centauri
+          </span>
+
+        </div>
+
+      </div>
+
+      <div class="ficha-fila">
+
+        <img src="estrella de neutrones.jfif" class="img-ficha">
+
+        <div class="info-ficha">
+
+          <h3>ESTRELLA DE NEUTRONES</h3>
+
+          <p>
+            Núcleos ultra densos que quedan
+            tras una supernova.
+          </p>
+
+          <span class="ejemplo">
+            EJEMPLO: Pulsar de Cangrejo
+          </span>
+
+        </div>
+
+      </div>
+
+      <div class="ficha-fila">
+
+        <img src="estrella de preones.jpg" class="img-ficha">
+
+        <div class="info-ficha">
+
+          <h3>
+            ESTRELLA DE PREONES
+            <small>(HIPOTÉTICA)</small>
+          </h3>
+
+          <p>
+            Objetos teóricos compuestos por
+            partículas menores que los quarks.
+          </p>
+
+          <span class="ejemplo">
+            ESTADO: No detectada
+          </span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- PLANETAS -->
+  <div id="detalle-planetas" class="seccion-detalle">
+
+    <button class="btn-volver" onclick="volverMenu()">
+      [ VOLVER ]
+    </button>
+
+    <div class="contenedor-lista">
+
+      <div class="ficha-fila">
+
+        <img src="planeta rocoso.jfif" class="img-ficha">
+
+        <div class="info-ficha">
+
+          <h3>PLANETAS ROCOSOS</h3>
+
+          <p>
+            Mundos con superficie sólida
+            compuestos de roca y metal.
+          </p>
+
+          <span class="ejemplo">
+            EJEMPLO: La Tierra
+          </span>
+
+        </div>
+
+      </div>
+
+      <div class="ficha-fila">
+
+        <img src="planeta gaseoso.jpg" class="img-ficha">
+
+        <div class="info-ficha">
+
+          <h3>PLANETAS GASEOSOS</h3>
+
+          <p>
+            Gigantes compuestos de hidrógeno
+            y helio.
+          </p>
+
+          <span class="ejemplo">
+            EJEMPLO: Júpiter
+          </span>
+
+        </div>
+
+      </div>
+
+      <div class="ficha-fila">
+
+        <img src="planeta helado.jpg" class="img-ficha">
+
+        <div class="info-ficha">
+
+          <h3>PLANETAS HELADOS</h3>
+
+          <p>
+            Mundos ricos en agua y gases
+            congelados.
+          </p>
+
+          <span class="ejemplo">
+            EJEMPLO: Neptuno
+          </span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- AGUJEROS NEGROS -->
+  <div id="detalle-agujeros" class="seccion-detalle">
+
+    <button class="btn-volver" onclick="volverMenu()">
+      [ VOLVER ]
+    </button>
+
+    <div class="contenedor-lista">
+
+      <div class="ficha-fila">
+
+        <img src="agujero negro primordial.webp" class="img-ficha">
+
+        <div class="info-ficha">
+
+          <h3>PRIMORDIAL</h3>
+
+          <p>
+            Formados tras el Big Bang.
+          </p>
+
+          <span class="ejemplo">
+            EJEMPLO: Hipotéticos
+          </span>
+
+        </div>
+
+      </div>
+
+      <div class="ficha-fila">
+
+        <img src="agujero negro estelar.avif" class="img-ficha">
+
+        <div class="info-ficha">
+
+          <h3>ESTELAR</h3>
+
+          <p>
+            Creados por el colapso
+            de estrellas masivas.
+          </p>
+
+          <span class="ejemplo">
+            EJEMPLO: Cygnus X-1
+          </span>
+
+        </div>
+
+      </div>
+
+      <div class="ficha-fila">
+
+        <img src="agujero negro intermedio.jpg" class="img-ficha">
+
+        <div class="info-ficha">
+
+          <h3>INTERMEDIO</h3>
+
+          <p>
+            El punto medio entre
+            estelares y supermasivos.
+          </p>
+
+          <span class="ejemplo">
+            EJEMPLO: HLX-1
+          </span>
+
+        </div>
+
+      </div>
+
+      <div class="ficha-fila">
+
+        <img src="agujero negro.webp" class="img-ficha">
+
+        <div class="info-ficha">
+
+          <h3>SUPERMASIVO</h3>
+
+          <p>
+            Residen en el centro
+            de las galaxias.
+          </p>
+
+          <span class="ejemplo">
+            EJEMPLO: Sagitario A*
+          </span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- GALAXIAS -->
+  <div id="detalle-galaxias" class="seccion-detalle">
+
+    <button class="btn-volver" onclick="volverMenu()">
+      [ VOLVER ]
+    </button>
+
+    <div class="contenedor-lista">
+
+      <div class="ficha-fila">
+
+        <img src="galaxia espiral.jpg" class="img-ficha">
+
+        <div class="info-ficha">
+
+          <h3>ESPIRAL</h3>
+
+          <p>
+            Discos con brazos curvos
+            y estrellas jóvenes.
+          </p>
+
+          <span class="ejemplo">
+            EJEMPLO: Vía Láctea
+          </span>
+
+        </div>
+
+      </div>
+
+      <div class="ficha-fila">
+
+        <img src="galaxia eliptica.jpg" class="img-ficha">
+
+        <div class="info-ficha">
+
+          <h3>ELÍPTICA</h3>
+
+          <p>
+            Formas redondeadas con
+            estrellas antiguas.
+          </p>
+
+          <span class="ejemplo">
+            EJEMPLO: M87
+          </span>
+
+        </div>
+
+      </div>
+
+      <div class="ficha-fila">
+
+        <img src="galaxia lenticular.jpg" class="img-ficha">
+
+        <div class="info-ficha">
+
+          <h3>LENTICULAR</h3>
+
+          <p>
+            Discos sin brazos espirales
+            definidos.
+          </p>
+
+          <span class="ejemplo">
+            EJEMPLO: Galaxia del Sombrero
+          </span>
+
+        </div>
+
+      </div>
+
+      <div class="ficha-fila">
+
+        <img src="galaxia irregular.jpg" class="img-ficha">
+
+        <div class="info-ficha">
+
+          <h3>IRREGULAR</h3>
+
+          <p>
+            Sin forma simétrica clara.
+          </p>
+
+          <span class="ejemplo">
+            EJEMPLO: Nube de Magallanes
+          </span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- MISIONES -->
+  <div id="detalle-misiones" class="seccion-detalle">
+
+    <button class="btn-volver" onclick="volverMenu()">
+      [ VOLVER ]
+    </button>
+
+    <div class="contenedor-lista">
+
+      <div class="ficha-fila">
+
+        <img src="hubble.jpeg" class="img-ficha">
+
+        <div class="info-ficha">
+
+          <h3>MISIÓN HUBBLE</h3>
+
+          <p>
+            Capturó algunas de las imágenes
+            más famosas del universo.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="ficha-fila">
+
+        <img src="cassini.jpg" class="img-ficha">
+
+        <div class="info-ficha">
+
+          <h3>MISIÓN CASSINI</h3>
+
+          <p>
+            Exploró Saturno y sus lunas.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="ficha-fila">
+
+        <img src="james webb.jpg" class="img-ficha">
+
+        <div class="info-ficha">
+
+          <h3>JAMES WEBB</h3>
+
+          <p>
+            El telescopio más potente
+            construido hasta hoy.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="ficha-fila">
+
+        <img src="new horizons.jpg" class="img-ficha">
+
+        <div class="info-ficha">
+
+          <h3>NEW HORIZONS</h3>
+
+          <p>
+            Primera misión en visitar Plutón.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="ficha-fila">
+
+        <img src="voyager 1 2.webp" class="img-ficha">
+
+        <div class="info-ficha">
+
+          <h3>VOYAGER 1 & 2</h3>
+
+          <p>
+            Las naves humanas más lejanas
+            del espacio.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
